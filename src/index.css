@@ -1,0 +1,60 @@
+:root {
+  --ink: #102851;
+  --bg: #f5f9ff;
+  --gold: #ffc107;
+  --blue: #1e6fd9;
+  --shadow: 0 6px 30px rgba(16, 40, 81, 0.08);
+  font-family: 'Poppins', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  background: var(--bg);
+}
+
+h1 {
+  margin: 0;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* Flexbox centers the circle inside the square. */
+.square {
+  width: min(300px, 80vw);
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gold);
+  box-shadow: var(--shadow);
+}
+
+.circle {
+  width: 60%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--blue);
+}
